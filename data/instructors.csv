@@ -1,0 +1,4 @@
+"instructor_id","name","email","phone","academic_title","department","password_hash"
+"INS01","Dr. Christeen Ramsis","christeen.ramsis@eng.cu.edu.eg","01022334455","PROFESSOR","SBME","HdRfB+G1OC1wXciJd2Fhvw==:WusUkL5alTE9kUIexjp0kwKz2crjXYLjJPbI1dVO980="
+"INS02","Dr. Tamer Nabil","tamer.nabil@eng.cu.edu.eg","01133445566","LECTURER","SBME","LcpHz+k64sn8cTKJzA4aRA==:SkS18p/fpdj17/GRPPbdE+I9lTgGhgUDwjN1y3JMhjk="
+"INS03","Eng. Layla Fouad","layla.fouad@eng.cu.edu.eg","01244556677","TEACHING_ASSISTANT","SBME","fuRl5eI3/dlDi3M8qfjzDw==:BI1CSm2aapufaTVINN7PkVzcQjmBpx8XmTlFRNDgBaE="
